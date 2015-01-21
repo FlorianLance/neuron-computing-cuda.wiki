@@ -1,5 +1,4 @@
-Launch a training
------------------
+## Launch a training
 
 * In the settings panel, click on the "Add" button located in the "CORPUS LIST" group and select a corpus file in the dialog box. 
 The default directory for Corpus is : /data/input/Corpus.
@@ -26,6 +25,7 @@ The corpus uses a (P A O R, P A O R) coding (Predicate Action Object Receiver). 
 ***
 
 * Now click on the "Set" button located in the "CORPUS SETTINGS" group and select a settings file in the dialog box. 
+
 The default directory for Settings is : /data/input/Settings.
 
 The first line of the settings files lists the CCW (Closed Class Words) and the second defines the structure to be used. 
@@ -33,7 +33,19 @@ The CCW and the structure items must be separated by one blank.
 
 > Example :
 
-> First line : and s of the to . -ed -ing -s by it that was did , from
+> and s of the to . -ed -ing -s by it that was did , from
 
-> Second line : P0 A1 O2 R3
+> P0 A1 O2 R3
+
+The digit associated to the letter in the structure is the index.
+
+* Now pay attetion to the differents parameters in the "RESERVOIR PARAMETERS" group. The number of neurons is the critical parameters and may differ greatly according to the corpus size. 
+
+> Example : 
+
+> `- 10 sentences -> 500 Neurons`
+
+> `- 10 sentences -> 500 Neurons`
+
+> `- 10 sentences -> 500 Neurons`
 
