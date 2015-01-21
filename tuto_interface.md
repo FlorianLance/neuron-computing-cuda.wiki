@@ -24,7 +24,7 @@ The corpus uses a (P A O R, P A O R) coding (Predicate Action Object Receiver). 
 > `</test data>`
 ***
 
-* Now click on the "Set" button located in the "CORPUS SETTINGS" group and select a settings file in the dialog box. 
+* Now click on the "Set" button located in the "CORPUS SETTINGS" panel group and select a settings file in the dialog box. 
 
 The default directory for Settings is : /data/input/Settings.
 
@@ -39,7 +39,7 @@ The CCW and the structure items must be separated by one blank.
 
 The digit associated to the letter in the structure is the index.
 
-* Now pay attetion to the differents parameters in the "RESERVOIR PARAMETERS" group. The number of neurons is the critical parameters and may differ greatly according to the corpus size. 
+* Now pay attetion to the differents parameters in the "RESERVOIR PARAMETERS" panel group. The number of neurons is the critical parameters and may differ greatly according to the corpus size. 
 
 > Example : 
 
@@ -52,3 +52,10 @@ The digit associated to the letter in the structure is the index.
 > `- 300 sentences -> 10000 Neurons`
 
 > `- 460 sentences -> 18000 Neurons`
+
+You can test the parameters using the diffents options by doing a grid-search in order to improve the results.
+Default values should be fine for a first try with the others parameters.
+
+* Now look at the radio boxes in "TRAIN/TEST", click on "Train" and click on "START" in "COMPUTING".
+
+The training is now launched, you can check the processing with the loading bar in "STATE".
