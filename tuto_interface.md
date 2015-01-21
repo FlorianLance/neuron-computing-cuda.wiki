@@ -45,7 +45,10 @@ The digit associated to the letter in the structure is the index.
 
 > `- 10 sentences -> 500 Neurons`
 
-> `- 10 sentences -> 500 Neurons`
+> `- 50 sentences -> 2000 Neurons`
 
-> `- 10 sentences -> 500 Neurons`
+> `- 120 sentences -> 5000 Neurons`
 
+> `- 300 sentences -> 10000 Neurons`
+
+> `- 460 sentences -> 18000 Neurons`
