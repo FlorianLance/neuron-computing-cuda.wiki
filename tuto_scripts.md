@@ -8,3 +8,8 @@
 * test-yarp-x64.pl
 * reservoir-x64.pl
 
+Scripts :
+* win-clean.pl : clean all the solution
+* win-doc-generate : generate the doxygen documentation
+* win-doc-clean : clean the doxygen documentation
+* doc.pl (in the main directory) : open the default web browser and open the index.html of the generated documentation.
