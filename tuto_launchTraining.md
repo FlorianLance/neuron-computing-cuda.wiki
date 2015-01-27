@@ -59,3 +59,5 @@ Default values should be fine for a first try with the others parameters.
 * Now look at the radio boxes in "TRAIN/TEST", click on "Train" and click on "START" in "COMPUTING".
 
 The training is now launched, you can check the processing with the loading bar in "STATE". At the end you can check the results in the right panel and see the state of the output. (RESULTS,OUTPUT)
+
+The training can be saved in a directory, later the user will be able to load it and launch tests.
